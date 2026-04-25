@@ -1,0 +1,11 @@
+{:paths ["src" "resources"]
+ :deps {org.clojure/clojure {:mvn/version "1.12.4"}
+        metosin/reitit      {:mvn/version "0.7.2"}
+        ring/ring-jetty-adapter {:mvn/version "1.12.1"}
+        org.slf4j/slf4j-simple {:mvn/version "2.0.12"}
+        hiccup/hiccup {:mvn/version "2.0.0"}
+        andersmurphy/sqlite4clj
+        {:git/url "https://github.com/andersmurphy/sqlite4clj"
+         :git/sha "325b0acad81d7571c2c751986e96f833f891da4b"}}
+ :aliases {:dev {:extra-deps {ring/ring-devel {:mvn/version "1.15.3"}
+                              ring-refresh/ring-refresh {:mvn/version "0.2.0"}}}}}

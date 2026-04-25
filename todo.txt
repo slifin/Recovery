@@ -1,0 +1,7 @@
+- The data coming out the data is snake case we want kebab case
+
+- We should probably figure out what the inputs are going to be..
+
+- The trigger for sqlite will need updating to reflect what we find
+
+- We need a rebuild from history mechanism perhaps a pure sql file
